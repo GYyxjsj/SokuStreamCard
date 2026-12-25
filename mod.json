@@ -1,0 +1,12 @@
+{
+  "name": "SokuStreamCard",
+  "author": "一切安好",
+  "priority": "0",
+  "description": "宽屏窗口（或旧式无边框全屏）+ 4:3 居中 + 左右卡片区原生渲染的对战信息卡片：显示 P1/P2 玩家名、角色、必杀等级、等级分与胜负预测分差。",
+  "descriptionI18n": [],
+  "icon": null,
+  "banner": null,
+  "version": "0.1.0",
+  "main": "SokuStreamCard.dll",
+  "configFiles": ["SokuStreamCard.ini"]
+}
