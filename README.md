@@ -238,3 +238,7 @@ CacheSeconds=180
 - `SokuDirectXOptimizations` 的 `use_d3d9ex=1` 路径、其他独占全屏/窗口缩放模组、覆盖层/录屏软件叠加未验证。
 - 预测分差为本模组自定的公开近似公式（见上），与任何未公开的第三方预测算法可能不同；仅等级分与 `rd` 来自 `soku.cleista.cc` 的 WHR 数据。
 - 模组自身仅读取 INI 并向 `soku.cleista.cc` 发 HTTPS 查询；发行版不写任何日志或临时文件（开发版才会在模块目录写 `SokuStreamCard.log`）。
+## 许可协议
+
+- 本模组的**代码**以 [MIT 协议](LICENSE) 发布：可以自由使用、修改、分发（保留版权声明即可）。
+- `assets/` 目录中的角色立绘与技能卡图片素材取自 SokuStreaming，其版权归原作者及东方 Project 原作者（上海アリス幻樂団 / 黄昏フロンティア）所有，**不在 MIT 许可范围内**，仅作为本模组界面展示素材随仓库附带。
